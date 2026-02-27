@@ -1,0 +1,45 @@
+{
+  "_comment": "Copy the scheme into your settings.json 'schemes' array, and optionally add the profile to 'profiles.list'",
+  "scheme": {
+    "name": "Matrix",
+    "background": "#0D0208",
+    "foreground": "#00FF41",
+    "cursorColor": "#00FF41",
+    "selectionBackground": "#1A4D2E",
+    "black": "#0D0208",
+    "brightBlack": "#4A8A62",
+    "red": "#FF003C",
+    "brightRed": "#FF4D6D",
+    "green": "#00FF41",
+    "brightGreen": "#39FF6F",
+    "yellow": "#FFB000",
+    "brightYellow": "#FFD166",
+    "blue": "#008F47",
+    "brightBlue": "#00CC66",
+    "purple": "#00A480",
+    "brightPurple": "#33CCAA",
+    "cyan": "#00E5FF",
+    "brightCyan": "#66F0FF",
+    "white": "#B8E6C8",
+    "brightWhite": "#F0FFF4"
+  },
+  "profile": {
+    "name": "Matrix Whisper",
+    "commandline": "python \"%USERPROFILE%\\matrix-whisper\\whisper_stt.py\"",
+    "colorScheme": "Matrix",
+    "font": {
+      "face": "JetBrainsMono Nerd Font",
+      "size": 13,
+      "weight": "normal"
+    },
+    "cursorShape": "filledBox",
+    "useAcrylic": true,
+    "opacity": 92,
+    "padding": "16, 12, 16, 12",
+    "scrollbarState": "hidden",
+    "antialiasingMode": "cleartype",
+    "bellStyle": "none",
+    "suppressApplicationTitle": true,
+    "tabTitle": "MATRIX WHISPER"
+  }
+}
