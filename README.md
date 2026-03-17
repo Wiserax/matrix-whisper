@@ -21,7 +21,7 @@
 
 ## What It Does
 
-Press **Ctrl+Shift+Space** → speak → release → your words appear instantly wherever your cursor is. That's it.
+Press **Alt+K** → speak → press again → your words appear instantly wherever your cursor is. That's it.
 
 - 🎙️ **Real-time recording** with live audio level meter
 - ⚡ **Instant paste** via clipboard (no slow character-by-character typing)
@@ -97,7 +97,7 @@ python whisper_stt.py
 
 | Shortcut | Action |
 |----------|--------|
-| `Ctrl+Shift+Space` | Start / stop recording |
+| `Alt+K` | Start / stop recording |
 | `Ctrl+C` | Quit |
 
 ## Configuration
@@ -107,7 +107,7 @@ Edit the top of `whisper_stt.py`:
 ```python
 GROQ_MODEL   = "whisper-large-v3-turbo"  # Groq model
 SAMPLE_RATE  = 16000                      # Audio sample rate
-HOTKEY       = "ctrl+shift+space"         # Toggle recording
+HOTKEY       = "alt+k"                    # Toggle recording
 AUTO_PASTE   = True                       # Paste via Ctrl+V after transcription
 PASTE_DELAY  = 0.15                       # Delay before pasting (seconds)
 ```

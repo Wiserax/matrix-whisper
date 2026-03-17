@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 MATRIX WHISPER - Voice to Text
-Press Ctrl+Shift+Space to toggle recording.
+Press Alt+K to toggle recording.
 Transcribes speech via Groq Whisper API and pastes instantly.
 
 https://github.com/Wiserax/matrix-whisper
@@ -19,7 +19,7 @@ import httpx
 # -- Config ------------------------------------------------------------------
 GROQ_MODEL   = "whisper-large-v3-turbo"
 SAMPLE_RATE  = 16000
-HOTKEY       = "ctrl+shift+space"
+HOTKEY       = "alt+k"
 AUTO_PASTE   = True           # instant Ctrl+V paste
 PASTE_DELAY  = 0.15           # brief delay before paste for window focus
 RAIN_FRAMES  = 18
